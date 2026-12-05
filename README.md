@@ -9,8 +9,11 @@ Dieses Repository enthält nur die fertigen **Setups** und die Versionshinweise.
 
 ## Herunterladen und installieren
 
-1. Unter **[Releases › neueste Version](https://github.com/FigBudge/Kubus/releases/latest)** die Datei
-   `Kubus-Setup-<Version>.exe` herunterladen.
+> **Aktuelle Version: 0.24.1** – [**Kubus-Setup-0.24.1.exe herunterladen**](https://github.com/FigBudge/Kubus/releases/download/v0.24.1/Kubus-Setup-0.24.1.exe)
+> · [Neuerungen](https://github.com/FigBudge/Kubus/releases/tag/v0.24.1) · [alle Versionen](https://github.com/FigBudge/Kubus/releases)
+
+1. Das Setup über den Link oben herunterladen (oder unter
+   **[Releases › neueste Version](https://github.com/FigBudge/Kubus/releases/latest)**).
 2. Ausführen. Windows zeigt eventuell „Der Computer wurde durch Windows geschützt“, weil das Setup nicht
    signiert ist: **Weitere Informationen › Trotzdem ausführen**.
 3. Das Setup braucht keine Administratorrechte. Es installiert Kubus für den aktuellen Benutzer und legt den
