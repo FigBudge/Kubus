@@ -19,11 +19,17 @@ Dieses Repository enthält nur die fertigen **Setups** und die Versionshinweise.
 3. Das Setup braucht keine Administratorrechte. Es installiert Kubus für den aktuellen Benutzer und legt den
    Arbeitsordner **Dokumente\Kubus-Modelle** für Claude an.
 
-### Setup wird blockiert, ohne „Trotzdem ausführen“?
+### Setup wird blockiert, ohne „Trotzdem ausführen“, oder Fehler `0xc0e90002`?
 
 Dann ist in Windows 11 die **Intelligente App-Steuerung** (Smart App Control) eingeschaltet. Sie lässt nur
 signierte Programme zu, und das Kubus-Setup ist nicht signiert. Anders als beim Hinweis oben gibt es dann keinen
 Knopf zum Weitermachen.
+
+Manchmal zeigt Windows dabei nur eine Fehlermeldung mit dem Code **`0xc0e90002`**. Das ist kein Fehler in Kubus
+und keine kaputte Datei: Der Code bedeutet, dass eine Windows-Sicherheitsrichtlinie die Datei absichtlich
+gesperrt hat (`STATUS_SYSTEM_INTEGRITY_POLICY_VIOLATION`). Auf privaten Rechnern ist das fast immer die
+Intelligente App-Steuerung. Auf Firmenrechnern kann auch eine Richtlinie der IT-Abteilung dahinterstecken; dann
+hilft nur die IT.
 
 Ausschalten lässt sie sich unter **Windows-Sicherheit › App- & Browsersteuerung › Einstellungen für intelligente
 App-Steuerung › Aus**. Bitte vorher bedenken:
