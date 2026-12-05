@@ -19,6 +19,22 @@ Dieses Repository enthält nur die fertigen **Setups** und die Versionshinweise.
 3. Das Setup braucht keine Administratorrechte. Es installiert Kubus für den aktuellen Benutzer und legt den
    Arbeitsordner **Dokumente\Kubus-Modelle** für Claude an.
 
+### Setup wird blockiert, ohne „Trotzdem ausführen“?
+
+Dann ist in Windows 11 die **Intelligente App-Steuerung** (Smart App Control) eingeschaltet. Sie lässt nur
+signierte Programme zu, und das Kubus-Setup ist nicht signiert. Anders als beim Hinweis oben gibt es dann keinen
+Knopf zum Weitermachen.
+
+Ausschalten lässt sie sich unter **Windows-Sicherheit › App- & Browsersteuerung › Einstellungen für intelligente
+App-Steuerung › Aus**. Bitte vorher bedenken:
+
+- Danach prüft Windows auch andere neue Programme nicht mehr auf diese Weise. Der normale Virenschutz
+  (Microsoft Defender) und SmartScreen bleiben aktiv.
+- Je nach Windows-Version lässt sich die Intelligente App-Steuerung danach **nicht einfach wieder
+  einschalten**, sondern nur durch Zurücksetzen bzw. Neuinstallation von Windows.
+
+Wer das nicht möchte, kann Kubus auf diesem Rechner derzeit leider nicht installieren.
+
 Voraussetzung: Windows 10 oder 11 (64 Bit) mit OpenGL-fähiger Grafik.
 
 ## Updates
