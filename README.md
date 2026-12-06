@@ -9,8 +9,8 @@ Dieses Repository enthält nur die fertigen **Setups** und die Versionshinweise.
 
 ## Herunterladen und installieren
 
-> **Aktuelle Version: 0.27.4** – [**Kubus-Setup-0.27.4.exe herunterladen**](https://github.com/FigBudge/Kubus/releases/download/v0.27.4/Kubus-Setup-0.27.4.exe)
-> · [Neuerungen](https://github.com/FigBudge/Kubus/releases/tag/v0.27.4) · [alle Versionen](https://github.com/FigBudge/Kubus/releases)
+> **Aktuelle Version: 0.28.0** – [**Kubus-Setup-0.28.0.exe herunterladen**](https://github.com/FigBudge/Kubus/releases/download/v0.28.0/Kubus-Setup-0.28.0.exe)
+> · [Neuerungen](https://github.com/FigBudge/Kubus/releases/tag/v0.28.0) · [alle Versionen](https://github.com/FigBudge/Kubus/releases)
 
 1. Das Setup über den Link oben herunterladen (oder unter
    **[Releases › neueste Version](https://github.com/FigBudge/Kubus/releases/latest)**).
